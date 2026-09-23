@@ -1332,7 +1332,7 @@ class Component extends DCLogic {
       if(isSel){ btnStyle='width:100%;display:flex;align-items:center;justify-content:center;gap:8px;border:1px solid '+(isOpt?'#255449':'var(--action-primary-border)')+';border-radius:8px;background:'+(isOpt?'#2F6B5E':'var(--action-primary)')+';color:#fff;font:var(--type-button);padding:14px;cursor:pointer;box-shadow:'+(isOpt?'0 0 15px rgba(47,107,94,.24), var(--shadow-ambient)':'var(--shadow-primary)')+';'; label=isOpt?'Added':'Selected'; }
       else if(selDisabled){ btnStyle='width:100%;display:flex;align-items:center;justify-content:center;border:1px solid var(--border-subtle);border-radius:8px;background:var(--surface-subtle);color:var(--text-faint);font:var(--type-button);padding:14px;cursor:not-allowed;'; label='Pick a state first'; }
       else { const bdr=isOpt?'#255449':'var(--action-primary-border)', glow=isOpt?'0 0 15px rgba(47,107,94,.24), var(--shadow-ambient)':'var(--shadow-primary)';
-        btnStyle=rich
+        btnStyle=false
         ? 'width:100%;display:flex;align-items:center;justify-content:center;border:1px solid '+bdr+';border-radius:8px;background:'+accent.fg+';color:#fff;font:var(--type-button);padding:14px;cursor:pointer;box-shadow:'+glow+';'
         : 'width:100%;display:flex;align-items:center;justify-content:center;border:2px solid '+accent.fg+';border-radius:8px;background:#fff;color:'+accent.fg+';font:var(--type-button);padding:13px;cursor:pointer;'; label=(isOpt||rich)?'Add to set':'Select'; if(rich&&!isOpt&&baseDelta>0) label='Add to set for +'+this.fmt(baseDelta); if(rich&&isOpt) label='Add to set for +'+this.fmt(addPrice); }
       if(isSel&&rich) label=isOpt?'Added to your set':'In your set';
