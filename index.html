@@ -1842,7 +1842,7 @@ class Component extends DCLogic {
       stepScreenStyle:'position:absolute;inset:0;z-index:30;background:var(--surface-tint);display:flex;flex-direction:column;animation:fadeIn .2s;',
       stepHeaderStyle:'flex:none;display:grid;grid-template-columns:44px 1fr 44px;align-items:center;padding:'+(isMobile?'8px 12px 10px':'14px 22px')+';background:#fff;border-bottom:1px solid var(--border-hairline);',
       stepBodyStyle:roomCol
-        ? 'flex:1;overflow-y:auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) '+(twoCol?'336px':'384px')+';gap:'+(twoCol?'24px':'30px')+';align-items:start;padding:0 '+(twoCol?'24px':'30px')+';'
+        ? 'flex:1;overflow-y:auto;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) '+(twoCol?'336px':'384px')+';gap:'+(twoCol?'24px':'30px')+';align-items:start;padding:0 max('+(twoCol?'24px':'30px')+', calc((100% - '+(twoCol?'1280px':'1180px')+') / 2));'
         : 'flex:1;overflow-y:auto;min-height:0;',
       stepColStyle:isMobile
         ? 'padding:16px 16px 24px;display:flex;flex-direction:column;gap:16px;'
